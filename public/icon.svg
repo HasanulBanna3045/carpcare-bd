@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" width="192" height="192" role="img" aria-label="CarpCare BD">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2e8b57"/>
+      <stop offset="100%" stop-color="#1b6b42"/>
+    </linearGradient>
+  </defs>
+
+  <!-- rounded tile -->
+  <rect width="192" height="192" rx="44" fill="url(#bg)"/>
+
+  <!-- pond water: layered ripples so the mark reads as a pond, not just a fish -->
+  <path d="M0 128c26-15 52-15 78 0s52 15 78 0v64H0z" fill="#1f7a72" opacity="0.5"/>
+  <path d="M0 147c26-13 52-13 78 0s52 13 78 0v45H0z" fill="#d9f0ed" opacity="0.4"/>
+
+  <!-- carp -->
+  <g transform="translate(92 84)">
+    <ellipse cx="-4" cy="0" rx="43" ry="26" fill="#ffffff" opacity="0.97"/>
+    <path d="M34 0 L63 -21 L63 21 Z" fill="#ffffff" opacity="0.97"/>
+    <!-- dorsal fin -->
+    <path d="M-12 -24 q14 -13 28 -4" stroke="#ffffff" stroke-width="9"
+          fill="none" stroke-linecap="round" opacity="0.97"/>
+    <circle cx="-24" cy="-6" r="6" fill="#1b6b42"/>
+    <!-- gill curve -->
+    <path d="M-10 -13 q-7 13 0 26" stroke="#bfe6d2" stroke-width="4"
+          fill="none" stroke-linecap="round"/>
+  </g>
+</svg>
