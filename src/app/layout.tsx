@@ -4,6 +4,7 @@ import "./globals.css";
 import SyncProvider from "@/components/SyncProvider";
 import LanguageProvider from "@/components/LanguageProvider";
 import ServiceWorkerRegister from "@/components/ServiceWorkerRegister";
+import { Analytics } from "@vercel/analytics/next";
 
 export const metadata: Metadata = {
   title: "CarpCare BD — মাছ চাষিদের স্মার্ট সহকারী",
@@ -39,6 +40,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
           <SyncProvider />
         </LanguageProvider>
         <ServiceWorkerRegister />
+        <Analytics />
       </body>
     </html>
   );
